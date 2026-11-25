@@ -6,13 +6,13 @@ Senior Frontend Developer and freelancer in Copenhagen. I build performant, acce
 
 ## Building
 
-- **[Grundtone](https://grundtone.com)** · Open source design system with an MCP server
-- **KlangHaus platform** · EU first, selfhost first SaaS for music and education, built in Go
+- **[Grundtone](https://grundtone.com)** · Open-source design system with an MCP server
+- **KlangHaus platform** · EU-first, self-host-first SaaS for music and education, built in Go
 
 ## Stack
 
-**Frontend** React, Nextjs, Vue 3, Nuxt 4, TypeScript, SCSS · **Mobile** React Native, Expo, Nativescript · **Backend** Go, PostgreSQL, Drizzle, Supabase · **Tools** GitHub Actions, Docker, Storyblok, Sanity, PostHog, Sentry
+**Frontend** React, Next.js, Vue 3, Nuxt 4, TypeScript, SCSS · **Mobile** React Native, Expo, NativeScript · **Backend** Go, PostgreSQL, Drizzle, Supabase · **Tools** GitHub Actions, Docker, Storyblok, Sanity, PostHog, Sentry
 
 ## Beyond code
 
-🎛️ Co founder of [KlangHaus](https://klanghaus.dk), 10 sound studios in Copenhagen · 🎸 Guitarist in Waking Life
+🎛️ Co-founder of [KlangHaus](https://klanghaus.dk), 10 sound studios in Copenhagen · 🎸 Guitarist in Waking Life

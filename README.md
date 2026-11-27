@@ -6,7 +6,7 @@ Senior Frontend Developer and freelancer in Copenhagen. I build performant, acce
 
 ## Building
 
-- **[Grundtone](https://grundtone.com)** · Open-source design system with an MCP server
+- **[Grundtone](https://grundtone.dev)** · Open-source design system with an MCP server
 - **KlangHaus platform** · EU-first, self-host-first SaaS for music and education, built in Go
 
 → [See all projects](PROJECTS.md)

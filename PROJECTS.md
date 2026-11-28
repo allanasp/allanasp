@@ -7,20 +7,19 @@ A selection of products and platforms I have built or am building.
 ## Grundtone
 
 ### [Grundtone](https://grundtone.com)
-Open-source design system for React, React Native and Vue, with an MCP server.
-<!-- TODO: add a line on what makes it different -->
+Open-source design tokens for multi-brand theming: update once, apply everywhere. Nine npm packages for Vue, Nuxt and React Native, including an MCP server that gives AI agents the design system. MIT.
 
-**Stack** React · React Native · Vue · TypeScript
+**Stack** Vue · Nuxt · React Native · TypeScript · SCSS
 
 ### [Grundtone Studio](https://github.com/30Blackbirds/grundtone-studio)
-<!-- TODO: one-line description -->
+Self-hostable web app for managing Grundtone design systems with tokens. AGPL-3.0.
 
 **Stack** Go · Nuxt · Vue
 
 ## Platforms
 
 ### [Resotone](https://github.com/30Blackbirds/resotone)
-<!-- TODO: one-line description -->
+Self-hosted headless CMS in Go, in beta. Content types are defined in YAML, and Postgres is the only dependency. AGPL-3.0.
 
 **Stack** Go · Nuxt · Vue
 

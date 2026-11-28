@@ -6,20 +6,20 @@ A selection of products and platforms I have built or am building.
 
 ## Grundtone
 
-### [Grundtone](https://grundtone.dev)
+### [Grundtone](https://grundtone.com)
 Open-source design system for React, React Native and Vue, with an MCP server.
 <!-- TODO: add a line on what makes it different -->
 
 **Stack** React · React Native · Vue · TypeScript
 
-### [Grundtone Studio](https://studio.grundtone.dev)
+### [Grundtone Studio](https://github.com/30Blackbirds/grundtone-studio)
 <!-- TODO: one-line description -->
 
 **Stack** Go · Nuxt · Vue
 
 ## Platforms
 
-### [Resotone](https://resotone.dev)
+### [Resotone](https://github.com/30Blackbirds/resotone)
 <!-- TODO: one-line description -->
 
 **Stack** Go · Nuxt · Vue
